@@ -1,0 +1,5 @@
+CONTACT_NAME = bihari
+MESSAGE = teri bond wich pineapple!!
+INTERVAL_SECONDS = 1
+NUM_MESSAGES = 100
+
